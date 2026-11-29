@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        azusa_partner_library_azusa_covers
 // @namespace   https://greasyfork.org/users/1396048-moeruotaku
-// @version     2026.11.27.67
+// @version     2026.11.29.46
 // @description azusa_covers
 // @author      moeruotaku
 // @license     MIT
@@ -3646,5 +3646,7 @@ const azusa_covers = {
   34656: "https://img.azusa.wiki/p/AQEAAAAAAAAN39gS4j8h8Ns3G1sGQhkSsfY/AQFYoND3Bdu3E5yanGJP8Tou8RUx2LIVvkwFgqM_dEeR6qgX2qPOSneVyIipYvgWi1DJkgXNotLv1nRoMvOsYBiPZU9VftIrws5AY3QjUA",
   34657: "https://img.azusa.wiki/p/AQEAAAAAAAAN33NaHGb7h0u_EUSxJObFNVI/AQGzq2i8Aj-82ab6NKtyBJv9XrNfKyrheN0rg5kNiUGcmSqf7HhLWVGdNdenIRUCWvDDpjGlcYSDiW9TB5FnyBwzOFRi6GdBt15UamjgXQ",
   34658: "https://img.azusa.wiki/p/AQEAAAAAAAAN337eammA6KfV6qDRxLP-obc/AQEFfeyGpiJ_mlgKt1zxpzsJL2O8hAMdItr9IMkEn4xJLPgISJh2DRSVt8tnS2vObn0y-Szxecj0nBD1WlgKr4q7EeAhnH1zGY2AkuAhfQ",
-  34678: "https://lain.bgm.tv/r/400/pic/cover/l/de/d1/246723_zaGeI.jpg"
+  34678: "https://lain.bgm.tv/r/400/pic/cover/l/de/d1/246723_zaGeI.jpg",
+  34761: "https://img.azusa.wiki/p/AQEAAAAAAAAN3_iBQ15A7zn_R3EtbT-SG8k/AQHnY8pmtBjX66wBbd_I5_1ZbLEIj7nfnlH37PtTKxrRhvWnBVS1SgP_pWDmVxwbNvZtfl-cxFSOTqq9_tVyp-Wvuy4Zfzyn8hmaToKjtA",
+  34762: "https://img.azusa.wiki/p/AQEAAAAAAAAN30t8y50jGBqsHyC5pWHAw3g/AQFNLrlsQ41hBzicH3Spqzm3FBUm4Rh9g82xdOjiUUbCjrtITxmZU7sUddE9Gz9mvf-PQwQphGGA7u1HRcwUdt_LZq73P0fHXYND4tM11A"
 };
