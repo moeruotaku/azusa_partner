@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        azusa_partner
 // @namespace   https://greasyfork.org/users/1396048-moeruotaku
-// @version     2026.12.02.41
+// @version     2026.12.03.84
 // @description add bgm info to azusa
 // @author      moeruotaku
 // @license     MIT

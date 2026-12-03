@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        azusa_partner_library_bgm_tags
 // @namespace   https://greasyfork.org/users/1396048-moeruotaku
-// @version     2026.12.02.41
+// @version     2026.12.03.84
 // @description bgm_tags
 // @author      moeruotaku
 // @license     MIT
@@ -14033,6 +14033,7 @@ const bgm_tags = {
   463298: "画集|已购|画集·设定集|设定集|存盘|画集・設定資料集|原画|小林|福田晋一|已入",
   463335: "",
   463391: "轻小说|恋爱|出井愛|女仆|婚约|小说系列|2023",
+  463459: "",
   463493: "已完结|小说改|H|婚夫男主|日画TL|包办婚姻|少女漫|7|替身白月光|获得本命|日漫tl",
   463505: "逃跑受|执着攻|占有欲|国漫BL|深情攻|BL|已完结|BL漫画|强制爱",
   463518: "",
