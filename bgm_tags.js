@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        azusa_partner_library_bgm_tags
 // @namespace   https://greasyfork.org/users/1396048-moeruotaku
-// @version     2026.12.03.84
+// @version     2026.12.06.02
 // @description bgm_tags
 // @author      moeruotaku
 // @license     MIT
@@ -7929,6 +7929,7 @@ const bgm_tags = {
   221951: "漫画|异世界|轻改|小说改|2017|轻小说|坑|奇幻|一般向",
   221987: "alcot|Galgame|妹|废萌|纯爱|花澤さくら|GAL|PC|妹控福音|二代妹神|汉化",
   222032: "Galgame|あざらしそふと|甜作|幼驯染|纯爱|拔作|海豹社|幼なじみ|汉化|FD|PC",
+  222069: "漫画|岩本奈绪|漫画系列|日本|原创|女|系列",
   222121: "OST|VGM|2012|下村陽子",
   222145: "Galgame|桐谷华|调色板|分割商法|和泉つばす|妹|实妹|ぱれっと|9-nine-|PC|桐谷華",
   222146: "Nitro+|Galgame|猎奇|狂气|下倉バイオ|はましま薫夫|拔作|PC|2018|ADV|Nitroplus",

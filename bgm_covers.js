@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        azusa_partner_library_bgm_covers
 // @namespace   https://greasyfork.org/users/1396048-moeruotaku
-// @version     2026.12.03.84
+// @version     2026.12.06.02
 // @description bgm_covers
 // @author      moeruotaku
 // @license     MIT
@@ -7929,6 +7929,7 @@ const bgm_covers = {
   221951: "56/f4/221951_3zP12.jpg",
   221987: "84/73/221987_aoAsL.jpg",
   222032: "b1/24/222032_uSxsA.jpg",
+  222069: "9d/1a/222069_tEuFJ.jpg",
   222121: "d8/75/222121_jp.jpg",
   222145: "1d/5c/222145_s4Zqm.jpg",
   222146: "0a/1d/222146_v65fv.jpg",
