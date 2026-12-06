@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        azusa_partner_wall
 // @namespace   https://greasyfork.org/users/1396048-moeruotaku
-// @version     2026.12.06.02
+// @version     2026.12.06.73
 // @description add wall to azusa
 // @author      moeruotaku
 // @license     MIT
