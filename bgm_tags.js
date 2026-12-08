@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        azusa_partner_library_bgm_tags
 // @namespace   https://greasyfork.org/users/1396048-moeruotaku
-// @version     2026.12.06.73
+// @version     2026.12.08.68
 // @description bgm_tags
 // @author      moeruotaku
 // @license     MIT
@@ -15132,6 +15132,7 @@ const bgm_tags = {
   575239: "小说|轻小说",
   576481: "恐怖|青年|悬疑|搞笑|漫画|梦之阿朽|日本|猎奇|诸星大二郎|系列|短篇",
   576690: "画集|原创|日本",
+  577104: "漫画|连载中|灵异|悬疑|奇幻|日本|系列|7.5|金发萝莉|录像带",
   577187: "乙女|NS|乙女向|乙女ゲーム|PC|游戏|AVG|dramatic|さらちよみ|create|日乙",
   577985: "单行本|藤田和日郎|2018",
   578334: "短篇|同人|百合|Galgame|全年龄|PC|Web|VN|ADV|novelgame|氛围作",
