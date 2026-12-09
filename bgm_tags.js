@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        azusa_partner_library_bgm_tags
 // @namespace   https://greasyfork.org/users/1396048-moeruotaku
-// @version     2026.12.08.68
+// @version     2026.12.09.88
 // @description bgm_tags
 // @author      moeruotaku
 // @license     MIT
@@ -11680,6 +11680,7 @@ const bgm_tags = {
   353921: "漫画系列",
   354029: "漫画|异世界|后宫|精灵|倒贴|限制|黑妹|奇幻|恋爱|小说改|R18",
   354039: "恋爱|漫画|兄妹|校园|gal改|已完结|日常|全2卷|漫画系列|一般向",
+  354050: "已完结|全3卷|龙珠|系列|漫画系列|漫画改|漫画|日本",
   354103: "漫画|催眠麦克风|日本漫画|完结|ヒプノシスマイク|DRB|城キイコ|麻天狼|FP",
   354130: "漫画|奇幻|森下真|2021|講談社|月刊少年マガジン|勇者|原创|日常|魔王|日本",
   354161: "漫画系列|已完结|全8卷",
