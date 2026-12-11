@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        azusa_partner_library_bgm_covers
 // @namespace   https://greasyfork.org/users/1396048-moeruotaku
-// @version     2026.12.09.88
+// @version     2026.12.11.72
 // @description bgm_covers
 // @author      moeruotaku
 // @license     MIT
@@ -11671,6 +11671,7 @@ const bgm_covers = {
   353203: "d9/85/353203_Kc47K.jpg",
   353207: "6a/f0/353207_99c6c.jpg",
   353235: "ed/43/353235_seQfP.jpg",
+  353391: "e0/63/353391_AeDwi.jpg",
   353499: "77/72/353499_asEhA.jpg",
   353580: "50/8a/353580_1QK5q.jpg",
   353651: "7a/a6/353651_9Dgq3.jpg",
@@ -15131,6 +15132,7 @@ const bgm_covers = {
   574727: "b3/fc/574727_Zb0GB.jpg",
   575136: "aa/63/575136_7LLLm.jpg",
   575239: "0b/22/575239_pvVYL.jpg",
+  576389: "4c/50/576389_3PP3h.jpg",
   576481: "a6/cc/576481_CiUnq.jpg",
   576690: "9c/22/576690_M9mHn.jpg",
   577104: "9f/99/577104_700WO.jpg",
