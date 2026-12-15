@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        azusa_partner_library_bgm_a2b_updates
 // @namespace   https://greasyfork.org/users/1396048-moeruotaku
-// @version     2026.12.14.83
+// @version     2026.12.15.70
 // @description bgm_a2b_updates
 // @author      moeruotaku
 // @license     MIT
@@ -12,9 +12,6 @@
 // ==/UserScript==
 
 const bgm_a2b = {
-  34806: 18913,
-  34807: 368650,
-  34808: 577104,
   34809: 354050,
   34810: 546321,
   34811: 356902,
@@ -58,5 +55,13 @@ const bgm_a2b = {
   34851: 195692,
   34852: 318135,
   34853: 322968,
-  34854: 90813
+  34854: 90813,
+  34855: 418302,
+  34856: 340770,
+  34857: 296466,
+  34858: 56289,
+  34859: 499510,
+  34860: 395287,
+  34861: 19326,
+  34862: 549457
 };

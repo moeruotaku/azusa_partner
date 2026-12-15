@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        azusa_partner_library_bgm_tags
 // @namespace   https://greasyfork.org/users/1396048-moeruotaku
-// @version     2026.12.14.83
+// @version     2026.12.15.70
 // @description bgm_tags
 // @author      moeruotaku
 // @license     MIT
@@ -15014,6 +15014,7 @@ const bgm_tags = {
   548132: "SpikeChunsoft|悬疑|ADV|PC|打越钢太郎|NS|游戏|AVG|2025|推理|NS2",
   548433: "漫画|中国|已完结",
   549199: "画集|设定集|2025",
+  549457: "日本|少年|公式书",
   549535: "漫画|中国|原创|玄幻|少年",
   549818: "漫画|战斗|科幻|奇幻|日本",
   550010: "",
