@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        azusa_partner_library_bgm_scores
 // @namespace   https://greasyfork.org/users/1396048-moeruotaku
-// @version     2026.12.23.46
+// @version     2026.12.23.89
 // @description bgm_scores
 // @author      moeruotaku
 // @license     MIT
@@ -12821,6 +12821,7 @@ const bgm_scores = {
   407711: 6.5,
   407751: 10,
   407767: 7.2,
+  407768: 6.7,
   407774: 6.6,
   407804: 0,
   407807: 8.3,
@@ -14945,6 +14946,7 @@ const bgm_scores = {
   536916: 0,
   536972: 1.8,
   537130: 5.9,
+  537413: 7,
   537554: 0,
   537756: 4.3,
   537761: 6.7,
@@ -15104,6 +15106,7 @@ const bgm_scores = {
   565320: 8,
   565693: 3.8,
   566030: 6.5,
+  566302: 6.2,
   566420: 7.5,
   566799: 6,
   567021: 5.5,
