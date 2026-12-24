@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        azusa_partner_library_bgm_covers_updates
 // @namespace   https://greasyfork.org/users/1396048-moeruotaku
-// @version     2026.12.23.89
+// @version     2026.12.24.96
 // @description bgm_covers_updates
 // @author      moeruotaku
 // @license     MIT
@@ -14,10 +14,12 @@
 const bgm_covers = {
   565: "cb/cb/565_pWWbW.jpg",
   3510: "15/e1/3510_pWiY9.jpg",
-  3842: "7f/a2/3842_hBEh1.jpg",
   6397: "5e/62/6397_sLgUI.jpg",
   32487: "a3/cf/32487_vBwbb.jpg",
+  197004: "53/ca/197004_S77zw.jpg",
   254437: "49/28/254437_V0nL4.jpg",
+  259816: "1a/a6/259816_06XbO.jpg",
+  266498: "f1/5b/266498_3188F.jpg",
   292710: "cd/6b/292710_07ooV.jpg",
   298455: "51/9e/298455_05JE0.jpg",
   315436: "f9/47/315436_o9E6E.jpg",
@@ -27,10 +29,12 @@ const bgm_covers = {
   388481: "e3/af/388481_jI656.jpg",
   391448: "72/57/391448_OJjPm.jpg",
   407768: "b7/41/407768_i30QE.jpg",
+  412821: "b9/e4/412821_rT2TH.jpg",
   445083: "90/31/445083_BXuSi.jpg",
   470830: "37/7a/470830_JWj93.jpg",
   484602: "d6/62/484602_KWi1Y.jpg",
   497921: "36/ae/497921_58888.jpg",
+  506840: "ac/c1/506840_RdBrM.jpg",
   510155: "64/22/510155_dEn8Y.jpg",
   523632: "84/49/523632_R27ZV.jpg",
   537413: "ca/ff/537413_4YJK3.jpg",

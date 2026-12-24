@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        azusa_partner_library_azusa_covers
 // @namespace   https://greasyfork.org/users/1396048-moeruotaku
-// @version     2026.12.23.89
+// @version     2026.12.24.96
 // @description azusa_covers
 // @author      moeruotaku
 // @license     MIT

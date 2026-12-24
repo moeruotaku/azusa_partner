@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        azusa_partner_library_bgm_tags
 // @namespace   https://greasyfork.org/users/1396048-moeruotaku
-// @version     2026.12.23.89
+// @version     2026.12.24.96
 // @description bgm_tags
 // @author      moeruotaku
 // @license     MIT
@@ -12989,6 +12989,7 @@ const bgm_tags = {
   412660: "",
   412685: "漫画系列",
   412697: "漫画|奇幻|国漫|中国",
+  412821: "漫画|战斗|瀬下猛|杀手|青年漫画|講談社|青年|搞笑|原创|日本|漫画系列",
   412837: "",
   412839: "漫画",
   412884: "key|Galgame|短篇|FD|全年龄|樫田レオ|2014|推理|na-ga|PC|樋上いたる",
