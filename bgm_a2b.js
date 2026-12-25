@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        azusa_partner_library_bgm_a2b
 // @namespace   https://greasyfork.org/users/1396048-moeruotaku
-// @version     2026.12.25.96
+// @version     2026.12.26.08
 // @description bgm_a2b
 // @author      moeruotaku
 // @license     MIT
@@ -18047,5 +18047,8 @@ const bgm_a2b = {
   34897: 55911,
   34898: 324366,
   34899: 4536,
-  34900: 436086
+  34900: 436086,
+  34901: 386224,
+  34902: 450555,
+  34903: 201980
 };

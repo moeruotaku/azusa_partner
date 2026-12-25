@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        azusa_partner_library_bgm_tags
 // @namespace   https://greasyfork.org/users/1396048-moeruotaku
-// @version     2026.12.25.96
+// @version     2026.12.26.08
 // @description bgm_tags
 // @author      moeruotaku
 // @license     MIT
@@ -13798,6 +13798,7 @@ const bgm_tags = {
   450338: "漫画|恋爱|后宫|悬疑|已完结|校园|日本|系列|脊髄引き抜きの刑|フライ|2023",
   450526: "漫画|小说改|国漫|转生|国漫BG|嘴臭|都市|哔哩哔哩漫画|搞笑|重生|中国",
   450542: "",
+  450555: "漫画|恋爱|安藤優|擦边|2023|一般向|辣妹|画功好|年上|大学生|男主一般",
   450593: "BL漫画|双向奔赴|国漫BL|治愈|耽美|BL",
   450650: "百合|漫画|コダマナオコ|コミック百合姫|2023|一迅社|姬恋双|2024|系列|中短篇|社会人百合",
   450657: "",
